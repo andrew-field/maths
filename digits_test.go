@@ -351,8 +351,8 @@ func FuzzGetDigits(f *testing.F) {
 
 		sum := 0
 		exponent := 1
-		for i := len(digits) - 1; i >= 0; i-- {
-			sum += exponent * digits[i]
+		for _, digit := range slices.Backward(digits) {
+			sum += exponent * digit
 			exponent *= 10
 		}
 
