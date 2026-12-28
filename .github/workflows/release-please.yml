@@ -13,7 +13,7 @@ permissions: {}
 jobs:
   release-please:
     name: Call release please
-    uses: andrew-field/reusable-workflows/.github/workflows/release-please.yml@4d73bad3a23f8a32fba19f45d97609aab05b46fa # v1.5.31
+    uses: andrew-field/reusable-workflows/.github/workflows/release-please.yml@fb4490ab63d3cfa21caad5782080e24d2b985f54 # v1.5.32
 
     # Needs to inherit more than the GITHUB_TOKEN to trigger Github Actions CI checks. RELEASE_PLEASE_TOKEN needs to be added as a secret.
     secrets:
